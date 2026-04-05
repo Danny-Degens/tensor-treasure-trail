@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tensor Treasure Trail</title>
+  <meta name="description" content="A playful treasure map for spotting high-conviction crypto setups from whale flows and AI sentiment.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="backdrop"></div>
+  <main class="shell">
+    <header class="hero">
+      <p class="eyebrow">Live on-chain signals</p>
+      <h1>Tensor Treasure Trail</h1>
+      <p class="lede">Turn whale flows and AI sentiment into a treasure map that highlights where conviction may be gathering next.</p>
+      <div class="stats">
+        <div><span>Whale flow</span><strong id="flowScore">78</strong></div>
+        <div><span>AI sentiment</span><strong id="sentimentScore">64</strong></div>
+        <div><span>Signal bias</span><strong id="signalBias">Bullish</strong></div>
+      </div>
+    </header>
+
+    <section class="map-panel">
+      <div class="map-header">
+        <h2>Treasure Map</h2>
+        <p>Follow the trail markers to the strongest setup zones.</p>
+      </div>
+      <div class="map" aria-label="Treasure trail map">
+        <span class="trail trail-1"></span>
+        <span class="trail trail-2"></span>
+        <span class="trail trail-3"></span>
+        <button class="marker marker-1" type="button" data-note="Whale accumulation is rising near support.">A</button>
+        <button class="marker marker-2" type="button" data-note="Sentiment is recovering faster than price.">B</button>
+        <button class="marker marker-3" type="button" data-note="Liquidity pocket may attract a breakout hunt.">C</button>
+        <button class="marker chest" type="button" data-note="High-conviction zone: accumulation plus improving sentiment.">X</button>
+      </div>
+    </section>
+
+    <section class="insight-grid">
+      <article>
+        <h3>Whale Flow</h3>
+        <p id="flowText">Large wallets are clustering into a narrow range, suggesting stronger hands are active.</p>
+      </article>
+      <article>
+        <h3>AI Sentiment</h3>
+        <p id="sentimentText">Narrative tone is turning constructive after a short consolidation in social chatter.</p>
+      </article>
+      <article>
+        <h3>Setup Read</h3>
+        <p id="setupText">Best fits appear where accumulation, sentiment lift, and liquidity compression overlap.</p>
+      </article>
+    </section>
+  </main>
+
+  <div class="tooltip" id="tooltip" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
